@@ -1,0 +1,84 @@
+{
+  "topic": "Nintendo Switch 2 user sentiment",
+  "aliases": [
+    "nintendo switch 2",
+    "switch 2",
+    "switch2",
+    "ns2"
+  ],
+  "generated_at": "2026-12-03T10:15:00Z",
+  "note": "ILLUSTRATIVE SAMPLE DATASET for demo mode only. All handles, posts, figures, and claims are fictional; they do not represent real accounts, real posts, or real user data.",
+  "overview": "User conversation about the Nintendo Switch 2 is steady and high-volume, with spikes around holiday sales and new first-party releases. Most posts come from players sharing play impressions, screenshots, and purchase decisions, alongside game-news accounts, deal trackers, and technical analysts comparing performance. Tone is broadly warm toward the hardware and library, with recurring friction over prices, storage, and game-key cards.",
+  "key_themes": [
+    {
+      "theme": "Performance and screen upgrade",
+      "summary": "Owners frequently praise smoother frame rates, faster load times, and the larger display compared with the original Switch. Side-by-side clips of older games running better get strong engagement.",
+      "sentiment": "positive"
+    },
+    {
+      "theme": "Game and accessory pricing",
+      "summary": "Complaints about the cost of new releases, accessories, and paid upgrade editions are the most common negative thread, especially in holiday-shopping posts.",
+      "sentiment": "negative"
+    },
+    {
+      "theme": "Game-key cards and physical media",
+      "summary": "Collectors debate cartridges that act as download keys rather than containing the full game. Some see it as practical; others say it undermines physical ownership and preservation.",
+      "sentiment": "negative"
+    },
+    {
+      "theme": "Backward compatibility",
+      "summary": "Being able to carry over an existing library is repeatedly cited as a key reason to upgrade, with occasional reports of individual titles behaving oddly.",
+      "sentiment": "positive"
+    },
+    {
+      "theme": "Library depth over time",
+      "summary": "Players discuss whether the release cadence of new exclusive titles justifies the upgrade, with optimism about upcoming announcements tempered by 'waiting for more games' posts.",
+      "sentiment": "mixed"
+    },
+    {
+      "theme": "Storage and expansion",
+      "summary": "Users note that large downloads fill internal storage quickly and share advice on compatible expansion cards, often framing it as a hidden extra cost.",
+      "sentiment": "neutral"
+    }
+  ],
+  "sentiment": {
+    "positive_pct": 52,
+    "neutral_pct": 28,
+    "negative_pct": 20,
+    "summary": "Sentiment is clearly positive overall. Satisfaction centers on hardware performance, portability, and backward compatibility. Negative sentiment is driven by pricing and the game-key card debate rather than by the console itself. Neutral posts are largely deal alerts, storage tips, and release-date news."
+  },
+  "notable_voices": [
+    {
+      "handle": "@pixelcouch_mia",
+      "claim": "Posted a comparison clip of an older open-world game running on both consoles, calling the upgrade 'the best way to replay your backlog.'",
+      "context": "Most-shared impressions post of the week (fictional sample). Performance comparisons were not independently measured."
+    },
+    {
+      "handle": "@cartridge_keeper",
+      "claim": "Argued that game-key cards turn physical copies into 'expensive download codes' and urged collectors to check box labels before buying.",
+      "context": "Anchors the physical-media debate (fictional sample); replies split between preservation concerns and convenience arguments."
+    },
+    {
+      "handle": "@framerate_lab",
+      "claim": "Shared benchmark-style notes claiming most tested titles hold steadier frame rates in docked mode, with a few exceptions in handheld.",
+      "context": "Widely cited by technical audiences (fictional sample); methodology was questioned by some commenters."
+    },
+    {
+      "handle": "@dealwatch_ren",
+      "claim": "Reported that holiday bundles are selling out quickly at several retailers and advised buyers to avoid scalper listings.",
+      "context": "Anecdotal retail observations (fictional sample); unverified but consistent with similar posts from other deal trackers."
+    },
+    {
+      "handle": "@familygamer_tom",
+      "claim": "Said the console works well for family play but that buying extra controllers and games for multiple kids 'adds up fast.'",
+      "context": "Representative of the price-sensitivity thread among parents (fictional sample); drew many agreeing replies."
+    }
+  ],
+  "open_questions": [
+    "Will the first-party release pipeline over the next year be strong enough to sustain momentum?",
+    "Will game-key cards become standard for third-party releases, and how will collectors respond?",
+    "How will pricing of games and paid upgrade editions evolve as the platform matures?",
+    "Are the remaining backward-compatibility issues fixable with software updates?",
+    "Will third-party publishers bring more large, current-generation games to the platform?"
+  ]
+}
